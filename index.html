@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kavya Gudi | Data Analyst</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <h2>Kavya<span>.</span></h2>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+        <p class="tag">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Kavya Gudi</span></h1>
+
+        <h2>Aspiring Data Analyst</h2>
+
+        <p>
+            I'm an MCA graduate passionate about data analysis,
+            Python, SQL and data visualization.
+            I enjoy discovering patterns and converting
+            data into meaningful insights.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+
+        <a href="{{ url_for('static', filename='resume.pdf') }}"
+           class="btn outline" download>
+           Download Resume
+        </a>
+    </div>
+
+    <div class="profile">
+        <img src="{{ url_for('static',
+        filename='images/kavya.jpg') }}" alt="Kavya Gudi">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-content">
+
+        <p>
+            I am Kavya Gudi, an MCA graduate from
+            Narayana Engineering College with a CGPA of 9.17.
+        </p>
+
+        <p>
+            I am a motivated and detail-oriented fresher
+            seeking an opportunity as a Data Analyst.
+            I have knowledge of Python, SQL, Excel,
+            Power BI and data visualization.
+        </p>
+
+        <p>
+            I have completed internships in Python Programming
+            and Machine Learning. I have also worked on
+            projects involving retail analytics and
+            employee compensation analysis.
+        </p>
+
+        <p>
+            My goal is to build my career in Data Analytics
+            and contribute to data-driven business decisions.
+        </p>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section light">
+
+    <h2>Technical <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill">Python</div>
+        <div class="skill">Java (Basics)</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">NumPy</div>
+        <div class="skill">Exploratory Data Analysis</div>
+        <div class="skill">Statistics</div>
+        <div class="skill">SQL</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">Matplotlib</div>
+        <div class="skill">Seaborn</div>
+        <div class="skill">Excel</div>
+        <div class="skill">Jupyter Notebook</div>
+        <div class="skill">MySQL Workbench</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+
+    </div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships" class="section">
+
+    <h2>My <span>Internships</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Code Alpha</h3>
+            <p class="date">June – July 2025</p>
+
+            <h4>Python Programming Internship</h4>
+
+            <p>
+                Completed a one-month Python Programming
+                Internship and built a Basic Chatbot.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Codec Technologies</h3>
+            <p class="date">October – November 2025</p>
+
+            <h4>Machine Learning Internship</h4>
+
+            <p>
+                Completed a one-month Machine Learning
+                Internship and worked on an SMS Spam
+                Detection System.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section light">
+
+    <h2>My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card project-card">
+
+            <h3>Market Basket Analysis and Retail Insights</h3>
+
+            <p>
+                Developed a web-based retail analytics system
+                using the Apriori algorithm to analyze customer
+                purchasing patterns and generate product
+                recommendations.
+            </p>
+
+            <p class="tech">
+                Python | Apriori | Flask | Retail Analytics
+            </p>
+
+            <a href="https://github.com/kavyagudi/Market_Basket_Analysis_and_Retail_Insights"
+               target="_blank" rel="noopener">
+               View on GitHub →
+            </a>
+
+        </div>
+
+        <div class="card project-card">
+
+            <h3>Employee Compensation Analysis</h3>
+
+            <p>
+                Analyzed employee compensation data using
+                Python, Pandas and data visualization
+                techniques to identify salary trends
+                and patterns.
+            </p>
+
+            <p class="tech">
+                Python | Pandas | Data Visualization
+            </p>
+
+            <a href="https://github.com/kavyagudi/employee-compensation-analysis"
+               target="_blank" rel="noopener">
+               View on GitHub →
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+
+    <h2>Education & <span>Certifications</span></h2>
+
+    <div class="card">
+
+        <h3>Master of Computer Applications (MCA)</h3>
+
+        <p>Narayana Engineering College</p>
+
+        <p>Nellore, Andhra Pradesh</p>
+
+        <p>May 2026</p>
+
+        <h3>CGPA: 9.17 / 10</h3>
+
+    </div>
+
+    <div class="card">
+        <h3>Certifications</h3>
+
+        <p>HP-LIFE: AI for Business Professional</p>
+        <p>Data Science Workshop</p>
+        <p>Think Champ: Web Development</p>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section light">
+
+    <h2>Contact <span>Me</span></h2>
+
+    <p>I'm looking forward to connecting with you.</p>
+
+    <div class="contact-info">
+
+        <p>
+            Email:
+            <a href="mailto:kavyagudi045@gmail.com">
+                kavyagudi045@gmail.com
+            </a>
+        </p>
+
+        <p>Phone: +91 7288871025</p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/kavyagudi"
+               target="_blank" rel="noopener">
+               GitHub Profile
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/kavya-gudi"
+               target="_blank" rel="noopener">
+               LinkedIn Profile
+            </a>
+        </p>
+
+    </div>
+
+    <a href="mailto:kavyagudi045@gmail.com" class="btn">
+        Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Kavya Gudi | Data Analyst Portfolio</p>
+</footer>
+
+<script src="{{ url_for('static',
+filename='script.js') }}"></script>
+
+</body>
+</html>
